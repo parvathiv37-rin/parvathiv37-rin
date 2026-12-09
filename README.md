@@ -77,7 +77,7 @@ A BCA student with a growing passion for technology, creativity and problem-solv
 
 ---
 
-<h2 align="center"> GITHUB ANALYTICS </h2>
+<!-- <h2 align="center"> GITHUB ANALYTICS </h2>
 
 <div align="center">
 
@@ -87,22 +87,22 @@ A BCA student with a growing passion for technology, creativity and problem-solv
 
 <img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parvathiv37-rin&layout=compact&theme=radical&hide_border=true&bg_color=1A101A&title_color=FF8FB1&text_color=F8DCE8"/>
 
-<br/><br/>
+<br/><br/> -->
 
-<img width="95%" src="https://streak-stats.demolab.com?user=parvathiv37-rin&theme=radical&hide_border=true&background=1A101A&ring=FF69A6&fire=FF8FB1&currStreakLabel=FF8FB1"/>
+<!-- <img width="95%" src="https://streak-stats.demolab.com?user=parvathiv37-rin&theme=radical&hide_border=true&background=1A101A&ring=FF69A6&fire=FF8FB1&currStreakLabel=FF8FB1"/> -->
 
-</div>
+<!-- </div> -->
 
 ---
 
-<h2 align="center"> TROPHIES & ACHIEVEMENTS </h2>
+<!-- <h2 align="center"> TROPHIES & ACHIEVEMENTS </h2> -->
 
-<div align="center">
+<!-- <div align="center">
 
-<!-- <img src="https://github-profile-trophy.vercel.app/?username=parvathiv37-rin&theme=radical&no-frame=true&no-bg=true&column=4&margin-w=10"/> -->
+<!-- <img src="https://github-profile-trophy.vercel.app/?username=parvathiv37-rin&theme=radical&no-frame=true&no-bg=true&column=4&margin-w=10"/> 
 <img  src ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSICmPX7HVrXVG2gS_IWLY_caJf42RHkS3GgaBlU_cUAQ&s=10"/>
 
-</div>
+</div> -->
 
 ---
 
