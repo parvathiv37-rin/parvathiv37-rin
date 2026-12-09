@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=23&duration=2800&pause=900&color=FF8FB1&center=true&vCenter=true&width=650&lines=Hello%2C+welcome+to+my+world+%E2%9C%A8;Future+Data+%26+AI+Enthusiast;Learning+%E2%80%A2+Building+%E2%80%A2+Creating;Turning+ideas+into+reality+%F0%9F%8C%B8" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=23&duration=2800&pause=900&color=FF8FB1&center=true&vCenter=true&width=650&lines=Hello%2C+%E2%9C%A8;Future+Data+%26+AI+Enthusiast;Learning+%E2%80%A2+Building+%E2%80%A2+Creating;Turning+ideas+into+reality+%F0%9F%8C%B8" />
 
 <br/><br/>
 
