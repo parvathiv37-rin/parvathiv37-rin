@@ -99,7 +99,8 @@ A BCA student with a growing passion for technology, creativity and problem-solv
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=parvathiv37-rin&theme=radical&no-frame=true&no-bg=true&column=4&margin-w=10"/>
+<!-- <img src="https://github-profile-trophy.vercel.app/?username=parvathiv37-rin&theme=radical&no-frame=true&no-bg=true&column=4&margin-w=10"/> -->
+<img src="https://assets.pinterest.com/ext/embed.html?id=674977062948380689" height="519" width="236" frameborder="0" scrolling="no""></img>
 
 </div>
 
