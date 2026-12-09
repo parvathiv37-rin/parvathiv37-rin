@@ -32,11 +32,9 @@ A BCA student with a growing passion for technology, creativity and problem-solv
 
 💻 Currently learning Python, C++, SQL & DSA
 
-Exploring Artificial Intelligence and Machine Learning
+ Exploring Artificial Intelligence and Machine Learning
 
  Interested in Data Analytics and Software Development
-
- Learning something new every day.
 
 </div>
 
